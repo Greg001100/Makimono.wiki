@@ -11,7 +11,7 @@ Harmony, a Discord clone, is a web app that will allow users to create an accoun
 ### Notebooks
 - Users can organize notes into separate notebooks.
 - Notebooks can be favorited/added to a shortcut list.
-- Notebooks can be public or private, and shared accordingly.
+
 
 ### Notes
 - Each note will be associated to a notebook, and can be given a title.
